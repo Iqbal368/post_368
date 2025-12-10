@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">My Tasks</string>
+    <string name="today">HARI INI</string>
+    <string name="no_tasks">No Tasks Yet</string>
+    <string name="no_tasks_desc">Nikmati hari liburmu atau\nmulai buat daftar baru!</string>
+    <string name="add_task">Tambah Tugas Baru</string>
+    <string name="edit_task">Edit Tugas</string>
+    <string name="task_title">Judul Tugas</string>
+    <string name="task_description">Deskripsi (Opsional)</string>
+    <string name="deadline">Deadline</string>
+    <string name="save">Simpan</string>
+    <string name="cancel">Batal</string>
+    <string name="delete">Hapus</string>
+    <string name="task_deleted">Tugas dihapus</string>
+    <string name="task_updated">Tugas diperbarui</string>
+</resources>
